@@ -1,0 +1,27 @@
+{
+ "name": "L1775 Salary Survey Tool",
+ "short_name": "Salary Survey",
+ "start_url": "/survey/",
+ "scope": "/survey/",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#14284B",
+ "icons": [
+  {
+   "src": "/phone/icons/survey-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/phone/icons/survey-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/phone/icons/survey-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
