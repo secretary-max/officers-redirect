@@ -1,0 +1,27 @@
+{
+ "name": "L1775 Officers site",
+ "short_name": "1775 Officers",
+ "start_url": "/",
+ "scope": "/",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#14284B",
+ "icons": [
+  {
+   "src": "/phone/icons/site-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/phone/icons/site-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/phone/icons/site-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
