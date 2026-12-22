@@ -2,9 +2,9 @@
 <html lang="en"><head><meta charset="utf-8"><title>Reimbursements</title>
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <meta name="apple-mobile-web-app-title" content="Reimbursements">
-<link rel="apple-touch-icon" sizes="180x180" href="/phone/icons/reimbursements-180.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/phone/icons/reimbursements-touch.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/phone/icons/reimbursements-192.png">
-<link rel="manifest" href="/phone/reimbursements/app.webmanifest"><style>*{box-sizing:border-box}body{margin:0;background:#F1F4F9;color:#1c2433;font:17px/1.45 -apple-system,Inter,Roboto,Arial,sans-serif}
+<script>if (/Android/i.test(navigator.userAgent)) document.write('<link rel="manifest" href="/phone/reimbursements/app.webmanifest">');</script><style>*{box-sizing:border-box}body{margin:0;background:#F1F4F9;color:#1c2433;font:17px/1.45 -apple-system,Inter,Roboto,Arial,sans-serif}
 main{max-width:560px;margin:0 auto;padding:20px 16px 40px}h1{font-size:25px;line-height:1.2;color:#14284B;margin:0 0 6px}h2{font-size:19px;color:#14284B;margin:0 0 6px}
 .k{color:#7A610C;font-weight:600;font-size:14px;margin:0 0 4px}.c{background:#fff;border:1px solid #D5DCE8;border-radius:12px;padding:16px;margin:14px 0}
 a{color:#14407F}.t{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;min-height:84px;padding:12px 14px;margin:10px 0}
@@ -12,13 +12,13 @@ a{color:#14407F}.t{display:flex;gap:14px;align-items:center;text-decoration:none
 .top{display:flex;gap:16px;align-items:center}.top img{width:84px;height:84px;border-radius:19px;flex:none;box-shadow:0 1px 4px #0003}ol{margin:0;padding-left:22px}li{margin:8px 0}
 .b{display:inline-block;padding:11px 0;min-height:44px}.hide{display:none}</style>
 <script>
-// The phone saves whatever address is showing. Show the tool's short address, so the saved button opens the tool, not this page.
-history.replaceState(null, "", "/reimbursements/");
+// Reached from the list page: show the steps. Opened any other way (the saved home screen button): go straight to the tool.
+if (document.referrer.indexOf(location.origin + "/phone/") !== 0) location.replace("/reimbursements/");
 </script></head><body><main>
 <div class="top"><img src="/phone/icons/reimbursements-180.png" alt=""><div><p class="k">IAFF Local 1775</p><h1>Reimbursement Lookup Tool</h1></div></div>
 <div class="c" id="ios"><h2>On an iPhone, in Safari</h2><ol><li>Tap the <b>Share</b> button. On newer iPhones, tap the three dots (<b>&hellip;</b>) first.</li>
-<li>Scroll down and tap <b>Add to Home Screen</b>.</li><li>Turn <b>Open as Web App</b> off, if you see it. The tool then opens in Safari, where you are already signed in.</li><li>Tap <b>Add</b>.</li></ol></div>
+<li>Scroll down and tap <b>Add to Home Screen</b>.</li><li>Check that the picture matches the one at the top of this page.</li><li>Turn <b>Open as Web App</b> off, if you see it. The tool then opens in Safari, where you are already signed in.</li><li>Tap <b>Add</b>.</li></ol></div>
 <div class="c" id="and"><h2>On an Android phone, in Chrome</h2><ol><li>Tap the three dots at the top right.</li><li>Tap <b>Add to Home screen</b>.</li><li>If it asks, choose <b>Create shortcut</b>.</li><li>Tap <b>Add</b>.</li></ol></div>
-<p><a class="b" href="/phone/">All the tools</a> &nbsp;&nbsp; <a class="b" href="/reimbursements/">Open this tool now</a></p>
+<p><a class="b" href="/phone/">All the tools</a></p>
 <p style="font-size:15px;color:#47546B">Sign in with your iaff1775.org account. The button is only a shortcut: it saves no member information on your phone.</p>
 </main><script>var a=/Android/i.test(navigator.userAgent);document.getElementById(a?'ios':'and').className='hide';</script></body></html>
